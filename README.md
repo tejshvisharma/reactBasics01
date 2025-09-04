@@ -76,7 +76,15 @@ write in a way it looks pretty in readme.md file after I copy paste it
 React Mini App 🚀
 A simple yet interactive React application built with Vite that demonstrates fundamental React concepts through a friendly user interface.
 
-✨ What This App Does
+## 🚀 Features
+
+- **Dynamic Counter**: Increment counter with button clicks
+- **Customizable Step**: Set your own increment value (positive or negative)
+- **Real-time Validation**: Input validation for numeric values
+- **Responsive Design**: Works on desktop and mobile devices
+- **Modern UI**: Clean and intuitive user interface
+
+✨ What This App really Does
 This mini application features three interactive components:
 
 Welcome Introduction - A friendly greeting message
@@ -148,6 +156,9 @@ Modern React development workflow
 Perfect for beginners taking their first steps with React!
 
 📁 Project Structure
+
+![Click Counter Screenshot](./screenshot.png)
+
 text
 src/
 ├── App.jsx          # Main application component
